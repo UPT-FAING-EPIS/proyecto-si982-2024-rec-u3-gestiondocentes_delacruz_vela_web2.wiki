@@ -64,11 +64,6 @@ Optimización de la Interfaz de Usuario
 Integración con otros sistemas académicos
 Implementación de Firma Digital para Evaluaciones
 📅 Roadmap Visual (Para GitHub Wiki)
-Puedes agregar este roadmap visual en Mermaid.js dentro de la Wiki de GitHub:
-
-markdown
-Copiar
-Editar
 ```mermaid
 gantt
     title Roadmap del Proyecto
@@ -93,9 +88,8 @@ gantt
     Despliegue en Servidores      :2025-02-08, 2025-02-09
     Capacitación de Usuarios      :2025-02-10, 2025-02-13
     Evaluación Final              :2025-02-18, 2025-02-20
-yaml
-Copiar
-Editar
+
+
 
 ---
 
@@ -106,8 +100,6 @@ Editar
 4. **Guardar y visualizar el Roadmap interactivo**.  
 
 ---
-
-Este **Roadmap** brinda una visión clara de las fases del proyecto, prioridades y fechas clave. ¿Quieres agregar más detalles o ajustar algo? 😊🚀
 
 ## Páginas de la Wiki
 - [Home](Home)
