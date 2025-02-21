@@ -24,7 +24,7 @@ Sigue estos pasos para instalar y configurar el sistema:
 1. **Clonar el repositorio**:
    - Abre una terminal y ejecuta:
      ```bash
-     git clone https://github.com/UPT-FAING-EPIS/proyecto-si982-2024-rec-u1-delacruz_vela.git
+     git clone https://github.com/UPT-FAING-EPIS/proyecto-si982-2024-rec-u3-gestiondocentes_delacruz_vela_web2.git
      ```
 
 2. **Configurar la base de datos**:
