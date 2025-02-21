@@ -64,33 +64,6 @@ Optimización de la Interfaz de Usuario
 Integración con otros sistemas académicos
 Implementación de Firma Digital para Evaluaciones
 
-## 📅 Roadmap Visual (Para GitHub Wiki)
-```mermaid
-gantt
-    title Roadmap del Proyecto
-    dateFormat  YYYY-MM-DD
-    section Planificación y Análisis
-    Definición de Requerimientos :done, 2024-12-30, 2025-01-02
-    Análisis de Factibilidad      :done, 2025-01-03, 2025-01-04
-    Validación del Alcance        :done, 2025-01-05, 2025-01-06
-    
-    section Diseño del Sistema
-    Diseño de la Arquitectura     :active, 2025-01-07, 2025-01-09
-    Modelado de Base de Datos     :active, 2025-01-10, 2025-01-12
-    Creación de Wireframes UI     :2025-01-13, 2025-01-15
-    
-    section Desarrollo del Sistema
-    Implementación del Backend    :2025-01-16, 2025-01-20
-    Desarrollo del Frontend       :2025-01-21, 2025-01-24
-    Integración de Base de Datos  :2025-01-25, 2025-01-28
-    Pruebas y Optimización        :2025-01-31, 2025-02-07
-    
-    section Implementación y Cierre
-    Despliegue en Servidores      :2025-02-08, 2025-02-09
-    Capacitación de Usuarios      :2025-02-10, 2025-02-13
-    Evaluación Final              :2025-02-18, 2025-02-20
-
-
 ---
 
 ## Páginas de la Wiki
